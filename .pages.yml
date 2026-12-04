@@ -1,0 +1,39 @@
+media:
+  - name: documents
+    label: Newsletter PDFs
+    input: assets/uploads/newsletters
+    output: /assets/uploads/newsletters
+    categories: [document]
+    extensions: [pdf]
+content:
+  - name: newsletters
+    label: Newsletters
+    type: collection
+    path: _newsletters
+    filename: "{primary}.md"
+    create:
+      label: Add a newsletter
+    view:
+      fields: [title, date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Newsletter title
+        type: string
+        required: true
+      - name: date
+        label: Publication date
+        type: date
+        required: true
+      - name: description
+        label: Short description
+        type: text
+      - name: pdf
+        label: PDF newsletter
+        type: file
+        options:
+          media: documents
+          extensions: [pdf]
+        required: true
