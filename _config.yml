@@ -1,0 +1,13 @@
+title: NewslettersFromBambi
+description: A little window into the journey.
+url: "https://lepetitebambs.github.io"
+baseurl: "/newsletters-from-bambi"
+markdown: kramdown
+permalink: pretty
+collections:
+  newsletters:
+    output: false
+    sort_by: date
+exclude:
+  - README.md
+  - .pages.yml
